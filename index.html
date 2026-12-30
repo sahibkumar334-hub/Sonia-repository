@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonia Devi | Computer Application Learner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a href="#home" class="logo">Sonia Devi</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <ul id="menu" class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <div class="wrap two">
+        <div>
+          <h1>Sonia Devi</h1>
+          <p class="role">Computer Application Learner</p>
+          <p>Hello! I enjoy working with computers, office software and basic programming, and I am eager to keep learning and grow professionally.</p>
+          <div class="actions">
+            <a href="#about" class="btn">Explore My Portfolio</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+          </div>
+        </div>
+        <!-- Photo: put photo.jpg in this folder. Until then, "SD" is shown. -->
+        <div class="photo">
+          <span aria-hidden="true">SD</span>
+          <img src="photo.jpg" alt="Portrait of Sonia Devi" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- About and objective -->
+    <section id="about" class="section">
+      <div class="wrap two reveal">
+        <div>
+          <h2>About Me</h2>
+          <p>A motivated, responsible and enthusiastic learner with knowledge of computer applications, office software and basic programming. Interested in learning new technologies and developing professional skills.</p>
+          <h3>Personal Qualities</h3>
+          <ul class="chips">
+            <li>Self-Motivated</li>
+            <li>Responsible and Dedicated</li>
+          </ul>
+        </div>
+        <article class="objective">
+          <h3>Career Objective</h3>
+          <p>To build a successful career in a professional organization where I can utilize my computer knowledge, communication skills and creativity while continuously learning and contributing to organizational growth.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education timeline -->
+    <section id="education" class="section tint">
+      <div class="wrap">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li class="card reveal"><h3>12th Standard</h3></li>
+          <li class="card reveal"><h3>ITI – COPA</h3><p>Computer Operator and Programming Assistant</p><p>Govt. ITI (Women), Pathankot</p></li>
+          <li class="card reveal"><h3>Bachelor of Arts (BA)</h3><p>Pursuing from G.N.D.U.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills: the bars are decorative and do not show a level -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <h2>Technical Skills</h2>
+        <ul class="skills">
+          <li class="card reveal"><b aria-hidden="true">W</b><h3>MS Word &amp; Document Formatting</h3><i class="bar"></i></li>
+          <li class="card reveal"><b aria-hidden="true">X</b><h3>MS Excel &amp; Spreadsheets</h3><i class="bar"></i></li>
+          <li class="card reveal"><b aria-hidden="true">P</b><h3>MS PowerPoint</h3><i class="bar"></i></li>
+          <li class="card reveal"><b aria-hidden="true">&lt;/&gt;</b><h3>Basic Programming</h3><i class="bar"></i></li>
+          <li class="card reveal"><b aria-hidden="true">DB</b><h3>Database Management (DBMS)</h3><i class="bar"></i></li>
+          <li class="card reveal"><b aria-hidden="true">PC</b><h3>Computer Fundamentals</h3><i class="bar"></i></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section dark">
+      <div class="wrap two reveal">
+        <div>
+          <h2>Contact Me</h2>
+          <p><strong>Phone</strong><br><a href="tel:+918427814389">8427814389</a></p>
+          <p><strong>Email</strong><br><a href="mailto:sahibkumar334@gmail.com">sahibkumar334@gmail.com</a></p>
+          <p><strong>Location</strong><br>Village Harse Mansar, Tehsil Mukerian, District Hoshiarpur, Punjab – 144306.</p>
+        </div>
+        <form id="form" class="card">
+          <label for="name">Your name</label>
+          <input id="name" required autocomplete="name">
+          <label for="email">Your email</label>
+          <input id="email" type="email" required autocomplete="email">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" required></textarea>
+          <button class="btn" type="submit">Open email draft</button>
+          <p id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Sonia Devi</strong><br>Computer Application Learner</p>
+    <p>&copy; <span id="year"></span> Sonia Devi. All rights reserved.</p>
+  </footer>
+  <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
